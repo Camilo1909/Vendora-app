@@ -10,7 +10,10 @@ class ApiClient {
 
   ApiClient._internal() {
     _dio = Dio(BaseOptions(
-      baseUrl: 'http://localhost:8000/api',
+      baseUrl: const String.fromEnvironment(
+        'API_URL',
+        defaultValue: 'http://localhost:8000/api',
+      ),
       connectTimeout: const Duration(seconds: 10),
       receiveTimeout: const Duration(seconds: 10),
       headers: {'Content-Type': 'application/json'},
