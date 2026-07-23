@@ -1,6 +1,6 @@
 [build]
   command = """
-    git clone https://github.com/flutter/flutter.git -b stable --depth 1 /opt/build/flutter &&
+    git clone https://github.com/flutter/flutter.git -b 3.22.2 --depth 1 /opt/build/flutter &&
     export PATH="/opt/build/flutter/bin:$PATH" &&
     flutter config --no-analytics &&
     flutter pub get &&
